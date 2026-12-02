@@ -12,3 +12,7 @@ Customer ID: CUST102
 Claim Type: Vehicle Accident
 Claim Amount: 75000
 Claim Status: Under Review
+
+
+
+this is very urgent claim record do it .........
